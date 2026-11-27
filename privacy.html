@@ -17,14 +17,15 @@
 
   <h2>Google data it uses</h2>
   <ul>
-    <li><strong>Gmail (read-only):</strong> Benny Bot reads emails that look like bills or statements to find the payee, amount and due date. It cannot send, change or delete email.</li>
+    <li><strong>Gmail (read-only):</strong> Benny Bot reads Amazon shipping emails (from Amazon's shipment-tracking and order-update addresses only) to tell the household when a package ships, is out for delivery, is delayed or is delivered. It keeps only the item description Amazon gives, the status and the expected date; never tracking numbers, order numbers or addresses. It cannot search other email, and cannot send, change or delete email.</li>
     <li><strong>Google Calendar:</strong> Benny Bot reads and creates events on the household's calendars when a household member asks it to.</li>
   </ul>
 
   <h2>How the data is handled</h2>
   <ul>
     <li>Data is stored on a computer owned by the household.</li>
-    <li>Message and email text may be sent to the Anthropic Claude API to understand requests and pull out bill details. Anthropic does not use API data to train its models by default.</li>
+    <li>Message and email text, and photos or PDFs of bills a household member sends, may be sent to the Anthropic Claude API to understand requests and pull out bill details. Anthropic does not use API data to train its models by default.</li>
+    <li>Bill details and bill photos are stored in the household's own Notion workspace. Only the last 4 digits of an account number are kept.</li>
     <li>Data is never sold, shared for advertising, or given to anyone outside the household, except the service providers needed to run the app (Google, Anthropic, Meta WhatsApp and Notion).</li>
     <li>Benny Bot's use of information received from Google APIs follows the Google API Services User Data Policy, including the Limited Use requirements.</li>
   </ul>
